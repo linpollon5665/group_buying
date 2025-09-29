@@ -1,0 +1,10 @@
+{
+   "model": true,
+   "token": "aaaaa目前沒有用到",
+   "x-token": "epcome",
+   "apiPrefix": "http://114.33.173.51:27370",
+   "database_key": "db5",
+   "gbname": "大買特買團購",
+   "gbdate": "2027/01/01 - 2028/12/31"
+ }
+ 
